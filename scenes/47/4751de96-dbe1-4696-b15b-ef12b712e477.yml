@@ -1,0 +1,16 @@
+c_studio:
+  - Czech First Video
+  - null
+performers:
+  remove: []
+  append:
+    - id: 46a9c6b1-b078-4391-abd5-4513d0fb95a3
+      name: Michelle Wild
+      appearance: null
+      disambiguation: 2005-2007, Czech
+    - id: null
+      name: Monika
+      appearance: null
+      disambiguation: Czech First Video
+      status: new
+      status_url: https://www.iafd.com/person.rme/id=cd3cab9c-399e-49d4-b277-aefb3bad59a2
