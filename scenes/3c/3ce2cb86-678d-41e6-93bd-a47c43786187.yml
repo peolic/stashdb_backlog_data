@@ -1,11 +1,11 @@
 fingerprints:
   - algorithm: phash
     hash: eda94d6d2ccca18c
-    correct_scene_id: null
+    correct_scene_id: 01a24858-d9b1-7bb1-8660-1566cfa349ad
     duration: 1442
   - algorithm: phash
     hash: ede94d2d2ccca18c
-    correct_scene_id: null
+    correct_scene_id: 01a24858-d9b1-7bb1-8660-1566cfa349ad
     duration: 1442
   - algorithm: phash
     hash: ada94d2921e6b19d
