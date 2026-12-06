@@ -1,0 +1,13 @@
+fingerprints:
+  - algorithm: phash
+    hash: eda94d6d2ccca18c
+    correct_scene_id: null
+    duration: 1442
+  - algorithm: phash
+    hash: ede94d2d2ccca18c
+    correct_scene_id: null
+    duration: 1442
+  - algorithm: phash
+    hash: ada94d2921e6b19d
+    correct_scene_id: null
+    duration: 1444
