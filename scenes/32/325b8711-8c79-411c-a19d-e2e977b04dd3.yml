@@ -1,0 +1,5 @@
+fingerprints:
+  - algorithm: phash
+    hash: d819f634f1933c98
+    correct_scene_id: 01a23389-c443-70bf-96e4-3e961d7acb50
+    duration: 4279
