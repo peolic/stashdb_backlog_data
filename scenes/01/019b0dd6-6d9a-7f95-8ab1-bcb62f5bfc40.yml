@@ -1,0 +1,13 @@
+fingerprints:
+  - algorithm: phash
+    hash: f6d4a0f0f90b426e
+    correct_scene_id: null
+  - algorithm: oshash
+    hash: fbc943f6a095f71a
+    correct_scene_id: null
+  - algorithm: oshash
+    hash: 92e5a938e41f0bbf
+    correct_scene_id: null
+  - algorithm: phash
+    hash: f6d4a0f2f90b424e
+    correct_scene_id: null
