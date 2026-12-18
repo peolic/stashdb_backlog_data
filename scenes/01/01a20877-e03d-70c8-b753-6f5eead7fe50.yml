@@ -1,0 +1,11 @@
+c_studio:
+  - Lucy Aura
+  - null
+performers:
+  remove: []
+  append:
+    - id: null
+      name: Sara Sativa
+      appearance: Sara
+      status: new
+      status_url: https://www.iafd.com/person.rme/id=ac4c1721-3f0f-4069-bda4-3e051ea24ed0

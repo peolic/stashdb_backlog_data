@@ -1,0 +1,11 @@
+c_studio:
+  - Rocket Powers
+  - null
+performers:
+  remove: []
+  append:
+    - id: null
+      name: Nadya Banks
+      appearance: null
+      status: new
+      status_url: https://www.iafd.com/person.rme/id=f14e8e31-fa0b-4de6-9b9b-767fa2d2088c
